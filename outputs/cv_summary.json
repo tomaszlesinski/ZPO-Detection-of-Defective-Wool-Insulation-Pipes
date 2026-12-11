@@ -1,0 +1,31 @@
+{
+  "backbone": "efficientnet_b0",
+  "img_size": 256,
+  "n_folds": 5,
+  "monitor": "val_f1",
+  "pos_weight": 9.0,
+  "rotation_deg": 15,
+  "mean_fold_f1_at_0_5": 0.8427451014518738,
+  "std_fold_f1_at_0_5": 0.045533738006047625,
+  "oof_at_0_5": {
+    "threshold": 0.5,
+    "f1": 0.8444444537162781,
+    "precision": 0.949999988079071,
+    "recall": 0.7599999904632568,
+    "accuracy": 0.972000002861023,
+    "auprc": 0.8263295888900757,
+    "auroc": 0.9139999747276306,
+    "tp": 38,
+    "fp": 2,
+    "fn": 12,
+    "tn": 448
+  },
+  "best_fold_index": 5,
+  "fold_checkpoints": [
+    "/home/risa/2sem/zpo/zpo_projekt_1/Lesi\u0144ski_Tomasz_source_code/checkpoints/fold1_efficientnet_b0.ckpt",
+    "/home/risa/2sem/zpo/zpo_projekt_1/Lesi\u0144ski_Tomasz_source_code/checkpoints/fold2_efficientnet_b0.ckpt",
+    "/home/risa/2sem/zpo/zpo_projekt_1/Lesi\u0144ski_Tomasz_source_code/checkpoints/fold3_efficientnet_b0.ckpt",
+    "/home/risa/2sem/zpo/zpo_projekt_1/Lesi\u0144ski_Tomasz_source_code/checkpoints/fold4_efficientnet_b0.ckpt",
+    "/home/risa/2sem/zpo/zpo_projekt_1/Lesi\u0144ski_Tomasz_source_code/checkpoints/fold5_efficientnet_b0.ckpt"
+  ]
+}

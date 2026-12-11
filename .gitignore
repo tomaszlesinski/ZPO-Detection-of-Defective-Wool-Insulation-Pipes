@@ -1,0 +1,17 @@
+wool_pipes_dataset/
+.texbuild/
+__pycache__/
+*.pyc
+mlflow.db
+mlruns/
+outputs/logs_fold*/
+checkpoints/fold1_efficientnet_b0.ckpt
+checkpoints/fold2_efficientnet_b0.ckpt
+checkpoints/fold3_efficientnet_b0.ckpt
+checkpoints/fold4_efficientnet_b0.ckpt
+/fold5_efficientnet_b0.ckpt
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.tex

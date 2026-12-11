@@ -1,0 +1,36 @@
+# Konfiguracja docelowa: EfficientNet-B0 @ 256x256 (5-Fold CV + eksport najlepszego folda ONNX)
+seed: 42
+
+data:
+  data_dir: "wool_pipes_dataset"
+  img_size: 256
+  n_folds: 5
+  batch_size: 16
+  num_workers: 6
+
+augmentations:
+  hflip_p: 0.5
+  vflip_p: 0.5
+  rotation_deg: 15
+  reflect_pad: 32
+  brightness: 0.15
+  contrast: 0.15
+  saturation: 0.10
+  erasing_p: 0.15
+  erasing_scale: [0.01, 0.04]
+
+model:
+  dropout: 0.3
+
+training:
+  epochs: 120
+  lr: 1.0e-4
+  weight_decay: 1.0e-3
+  pos_weight: 9.0
+  patience: 20
+  precision: "16-mixed"
+
+outputs:
+  checkpoint_dir: "checkpoints"
+  output_dir: "outputs"
+  onnx_path: "model_effnet_fold5.onnx"
